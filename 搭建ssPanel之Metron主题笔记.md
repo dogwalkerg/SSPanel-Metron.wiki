@@ -103,6 +103,10 @@ php xcat SyncRadius syncusers
 php xcat Tool initQQWry
 php xcat Tool initdownload
 ```
+ ## cd 到域名目录下执行
+```bash
+php xcat createAdmin
+```
 ## 8.使用宝塔面板的计划任务配置
 - 每日任务 (必须)
 - 任务类型：Shell 脚本
