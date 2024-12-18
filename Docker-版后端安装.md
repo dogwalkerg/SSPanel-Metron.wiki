@@ -21,3 +21,23 @@ docker run -d --name=ssrmu -e NODE_ID=node_id -e API_INTERFACE=modwebapi -e WEBA
 
 上面转自：https://www.v2rayn.net/37.html
 
+## Docker soga后端 
+-  soga:
+```bash
+docker run --restart=always --name V4 -d -v /etc/soga/:/etc/soga/ --network host rmanluo/crack-soga \
+--type=sspanel-uim \
+--server_type=v2ray \
+--api=webapi \
+--webapi_url=https://xxx.xxx.com/ \
+--webapi_mukey=设置里的muKey \
+--soga_key=mgwx \
+--node_id=6
+```
+- 面板中专格式：server=xxx.roxxx.com|outside_port=31001为中专后的域名和端口
+```bash 
+70.40.10.20;30169;2;;ws;path=/|host=video.10010.com|server=xxx.roxxx.com|outside_port=31001
+```
+```bash
+70.40.10.20;30169;2;;ws;path=/
+```
+- 第三行为IP
