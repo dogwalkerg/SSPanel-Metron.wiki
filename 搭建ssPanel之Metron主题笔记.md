@@ -103,7 +103,8 @@ php xcat SyncRadius syncusers
 php xcat Tool initQQWry
 php xcat Tool initdownload
 ```
- ## cd 到域名目录下执行
+ ## 创建管理员
+- cd 到域名目录下执行
 ```bash
 php xcat createAdmin
 ```
